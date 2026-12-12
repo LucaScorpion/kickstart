@@ -37,6 +37,8 @@ Omit headers unless the body requires multiple distinct sections.
 
 When working on a specific issue, start the body with "Closes #issue-number".
 
+When using `gh pr edit` with markdown body, wrap the argument in `$'...'` (ANSI-C quoting) to prevent bash from interpreting backticks as command substitution. E.g.: `gh pr edit 1 --body $'Body with `backticks`'`.
+
 ## 4. Return the PR URL
 
 Return the PR URL when done.
