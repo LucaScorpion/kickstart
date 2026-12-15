@@ -23,7 +23,7 @@
       "cp *": "allow",
       "date *": "allow",
       "echo *": "allow",
-      "find *": "ask", // Find can execute code with `-exec`.
+      "find *": "allow",
       "grep *": "allow",
       "head *": "allow",
       "ls *": "allow",
@@ -49,6 +49,7 @@
       "git diff *": "allow",
       "git log *": "allow",
       "git push": "allow", // Specifically without arguments.
+      "git show *": "allow",
       "git status *": "allow",
       "git switch *": "allow",
       // pnpm
